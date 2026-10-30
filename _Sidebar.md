@@ -1,3 +1,4 @@
+[Home](Home)
 * [Bill of Materials](Bill-of-Materials)
 * [3D Printed Parts](3D-printed-parts)
 * [Mainboard](mainboard)
