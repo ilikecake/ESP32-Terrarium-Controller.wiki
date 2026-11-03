@@ -1,5 +1,7 @@
 For this project, I needed to get wires inside the terrarium for various sensors and climate control systems. I wanted to do that in a way that preserved the sealed nature of the cage as much as possible. To do that, I put together a small 3D printed box that can be attached to the side of the terrarium.
 
+The box has two holes that go through the terrarium wall. The larger one I used for AC wires for things like lights and heaters. The smaller hole I used for low voltage sensors.
+
 ## Bill of Materials
 You will need the following parts to make this project.
 
