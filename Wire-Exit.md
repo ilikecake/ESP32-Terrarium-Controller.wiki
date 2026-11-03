@@ -1,6 +1,19 @@
 For this project, I needed to get wires inside the terrarium for various sensors and climate control systems. I wanted to do that in a way that preserved the sealed nature of the cage as much as possible. To do that, I put together a small 3D printed box that can be attached to the side of the terrarium.
 
-The box consists of a bottom part that can be attached to the terrarium wall with screws, and two larger holes that can have wires pass through them. There is also a smaller slit on the side that allows the wires to exit the box. There is a top part that attaches to the bottom to close it off.
 
-To install, attach the box to the side of the terrarium where you want it to be, and use the four guide features to mark on the side of the terrarium where the larger holes need to be drilled. The larger opening should be drilled with a 1" diameter bit, and the smaller opening with a 5/8" diameter.Drill two holes for each opening centered where the marks are from the printed part and use a small saw or sharp knife to cut between them to form a slot. This doesn't have to be that pretty, as it will be covered by the box in the end.
+## Assembly
+1. Print the base ([STL](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Base.STL), [STEP](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Base.STEP), [Solidworks](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Base.SLDPRT)) and top ([STL](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Top.STL), [STEP](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Top.STEP), [Solidworks](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Top.SLDPRT)) parts. These parts should be printed to be reasonably strong. I used five wall layers and 50% infill.
+1. Install heat set inserts into the six holes in the base.
+1. Stick foam to the base and top parts as shown below. Make sure that the top can still fit on the case with the foam. The foam should only be inside the two slots in the side of the part.
 
+
+## Installation
+1. Choose where you want to install on the terrarium. I chose a spot on the side near the upper back.
+1. Temporarily install the box to the side of the terrarium using the four mounting holes.
+1. Using the center marking feature on the base, mark the side of the terrarium in four spots as indicated. This is the center of the holes you will cut to pass the wires through the side.
+1. Remove the base from the terrarium.
+1. Drill the four holes in the side of the terrarium for the wire holes. The larger side should be drilled with a 1" diameter bit, the smaller side should be drilled with a 5/8" diameter bit. The drill holes should be centered on the marks you made in step 3.
+1. Using a small saw or file, clean up the area between the two holes to form two slots. This doesnt have to look too pretty, as you will be covering it up with the base in a bit. Make sure there are not any sharp edges that might cut wires.
+1. Reinstall the base to the side of the terrarium. Make sure that the large holes in the terrarium line up with the holes in the base.
+1. Run wires through the holes and out the small slot on the side of the base.
+1. When all wires are run, screw the top onto the base. The foam should form a reasonably good seal around the wires.
