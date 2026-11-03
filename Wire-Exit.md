@@ -4,7 +4,11 @@ For this project, I needed to get wires inside the terrarium for various sensors
 ## Assembly
 1. Print the base ([STL](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Base.STL), [STEP](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Base.STEP), [Solidworks](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Base.SLDPRT)) and top ([STL](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Top.STL), [STEP](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Top.STEP), [Solidworks](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Top.SLDPRT)) parts. These parts should be printed to be reasonably strong. I used five wall layers and 50% infill.
 1. Install heat set inserts into the six holes in the base.
+
+   [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_heat_set.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_heat_set.jpg)
 1. Stick foam to the base and top parts as shown below. Make sure that the top can still fit on the case with the foam. The foam should only be inside the two slots in the side of the part.
+
+   [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_base_foam.jpg" height="200">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_base_foam.jpg)[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_top_foam.jpg" height="200">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_top_foam.jpg)
 
 
 ## Installation
