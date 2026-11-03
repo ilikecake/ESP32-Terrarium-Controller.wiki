@@ -1,5 +1,17 @@
 For this project, I needed to get wires inside the terrarium for various sensors and climate control systems. I wanted to do that in a way that preserved the sealed nature of the cage as much as possible. To do that, I put together a small 3D printed box that can be attached to the side of the terrarium.
 
+## Bill of Materials
+You will need the following parts to make this project.
+
+| Part  | Quantity |
+| ------------- | ------------- |
+| 3D Printed Base  | 1  |
+| 3D Printed Top  | 1  |
+| [#4-40 Heat Set Inserts](https://www.mcmaster.com/93365A120/)  | 6  |
+| [#4-40 Machine Screws, 5/8" Length](https://www.mcmaster.com/91772A112/) | 6  |
+| Weatherstripping foam, .15" thick, .35" width  | A few inches  |
+
+In addition, you will need screws to attach the base to the terrarium wall. The mounting holes in the base are .194" diameter, so #8 screws are the right size. I used [these](https://www.mcmaster.com/99461A350/).
 
 ## Assembly
 1. Print the base ([STL](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Base.STL), [STEP](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Base.STEP), [Solidworks](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Base.SLDPRT)) and top ([STL](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Top.STL), [STEP](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Top.STEP), [Solidworks](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/3D%20Prints/Wire%20Exit/Wire%20Exit%20Top.SLDPRT)) parts. These parts should be printed to be reasonably strong. I used five wall layers and 50% infill.
