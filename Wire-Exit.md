@@ -14,6 +14,8 @@ For this project, I needed to get wires inside the terrarium for various sensors
 ## Installation
 1. Choose where you want to install on the terrarium. I chose a spot on the side near the upper back.
 1. Temporarily install the box to the side of the terrarium using the four mounting holes.
+
+   [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_mounting_dimensions.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_mounting_dimensions.jpg)
 1. Using the center marking feature on the base, mark the side of the terrarium in four spots as indicated. This is the center of the holes you will cut to pass the wires through the side.
 1. Remove the base from the terrarium.
 1. Drill the four holes in the side of the terrarium for the wire holes. The larger side should be drilled with a 1" diameter bit, the smaller side should be drilled with a 5/8" diameter bit. The drill holes should be centered on the marks you made in step 3.
