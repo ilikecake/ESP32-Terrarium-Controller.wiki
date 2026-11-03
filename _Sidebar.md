@@ -8,5 +8,6 @@
 * [Usage](usage)
 * [Extras](extras)
   * [Terrarium](terrarium)
+  * [Wire Exit](wire-exit)
   * [Misting System](misting-system)
   * [Light Levels](light-levels)
