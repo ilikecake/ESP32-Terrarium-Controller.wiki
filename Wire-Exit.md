@@ -32,12 +32,12 @@ In addition, you will need screws to attach the base to the terrarium wall. The 
 1. Temporarily install the box to the side of the terrarium using the four mounting holes.
 
    [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_mounting_dimensions.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_mounting_dimensions.jpg)
-1. Using the center marking feature on the base, mark the side of the terrarium in four spots as indicated. This is the center of the holes you will cut to pass the wires through the side.
+1. Using the center marking feature on the base, mark the side of the terrarium in four spots as indicated. This is the center of the holes you will cut to pass the wires through the terrarium wall.
 
    [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_marking_locations.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_marking_locations.jpg)
 1. Remove the base from the terrarium. You can now trim the center marking features from the base.
 1. Drill the four holes in the side of the terrarium for the wire holes. The larger side should be drilled with a 1" diameter bit, the smaller side should be drilled with a 5/8" diameter bit. The drill holes should be centered on the marks you made in step 3.
-1. Using a small saw or file, clean up the area between the two holes to form two slots. This doesnt have to look too pretty, as you will be covering it up with the base in a bit. Make sure there are not any sharp edges that might cut wires.
+1. Using a small saw or file, clean up the area between the two holes to form two slots. This doesn't have to look too pretty, as you will be covering it up with the base in a bit. Make sure there are not any sharp edges that might cut wires.
 1. Reinstall the base to the side of the terrarium. Make sure that the large holes in the terrarium line up with the holes in the base.
-1. Run wires through the holes and out the small slot on the side of the base.
+1. Run wires through the holes and out the small slot on the side of the base. There are features on the larger side to zip-tie the wires to the base to keep them organized.
 1. When all wires are run, screw the top onto the base. The foam should form a reasonably good seal around the wires.
