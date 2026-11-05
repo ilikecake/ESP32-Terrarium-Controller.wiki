@@ -2,7 +2,7 @@ For this project, I needed to get wires inside the terrarium for various sensors
 
 [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_installed.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_installed.jpg) [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_installed_open.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wire_entry_installed_open.jpg)
 
-The box has two holes that go through the terrarium wall. The larger one I used for AC wires for things like lights and heaters. The smaller hole I used for low voltage sensors.
+The box has two holes that go through the terrarium wall. The larger one I used for AC wires for things like lights and heaters. The smaller hole I used for low voltage sensors. I was able to fit five AC wires through the larger hole and five smaller diameter sensor wires (~.15" diameter) through the smaller hole.
 
 ## Bill of Materials
 You will need the following parts to make this project.
