@@ -118,5 +118,6 @@ Wire between the mainboard and the solid state relay board. I suggest at least t
 Connects a [DPDT switch](https://www.digikey.com/en/products/detail/nidec-components/MFS201N-Z/5086556) to the mainboard. With a battery present, this switch is the only way to completely power down the MCU. This switch does two things:
  * Ties the EN pin of the feather to ground. This turns off the regulator on the feather and shuts down the MCU.
  * Ties the EN pin of the main switching regulator on the mainboard to ground. This turns off the 12v->5v step down regulator.
-The combination of these two things removes all power from the mainboard except for on the battery pins. These enable signals are both low power, so 24-30 gauge wire is fine. I suggest two colors to differentiate between the ground and EN signals.
+
+The combination of these two things removes all power from the mainboard except for the battery pin. These enable signals are both low power, so 24-30 gauge wire is fine. I suggest two colors to differentiate between the ground and EN signals.
 </details>
