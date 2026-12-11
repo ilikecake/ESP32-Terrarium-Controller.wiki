@@ -85,3 +85,20 @@ This wire connects the AC to DC power supply to the mainboard. All the 12V power
 
 For this wire, start with a [premade DC cable assembly](https://www.digikey.com/en/products/detail/tensility/10-01779/5638255). Cut to length, and wire to a [4-pin connector](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/1-1123722-4/686668) with [crimp contacts](https://www.digikey.com/en/products/detail/jst-sales-america-inc/SVH-21T-P1-1/26213076). Only two wires of the connector need to be populated. Note that the crimp housing and contacts I list here are from different manufacturers. These are the ones I used and they worked fine. You can also use the contacts and sockets from the same manufacturer.
 </details>
+
+<details>
+<summary>Neopixel</summary>
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_neopixel.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_neopixel.jpg)
+
+Power and data for a single [Neopixel LED](https://www.adafruit.com/product/1558), so 24-30 gauge wire is plenty. I suggest using three wire colors: red, black, and a third color.
+
+| Wire Color     | Signal   | 
+| ------- | ------- |
+| Red | 5V Power | 
+| Black | Ground | 
+| Yellow | Data |
+
+The three pin connector here is unpolarized.
+</details>
+
