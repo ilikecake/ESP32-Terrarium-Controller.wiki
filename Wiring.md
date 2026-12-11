@@ -19,4 +19,30 @@ High Voltage:
 
 ## Low Voltage Wire Details
 
-### GPIO
+<details>
+<summary>GPIO</summary>
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_GPIO.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_GPIO.jpg)
+
+One wire will be connected to ground, and the other is connected to a weak pullup to the IO expander. I suggest using two wire colors to differentiate these wires, but it does not matter which wire goes to which side of the TS connector. 
+</details>
+
+<details>
+<summary>I2C</summary>
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_i2c.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_i2c.jpg)
+
+I2C requires four wires. I used 24 gauge for these. I suggest four wire colors, black, red, and two others.
+
+| Wire Color     | Signal   | 
+| ------- | ------- |
+| Red | 3.3V Power | 
+| Black | Ground | 
+| Green | SDA | 
+| Blue | SCL |
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_i2c_sl_side.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_i2c_sl_side.jpg) [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_i2c_m8_side.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_i2c_m8_side.jpg)
+
+
+</details>
+
