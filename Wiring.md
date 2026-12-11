@@ -42,7 +42,20 @@ I2C requires four wires. I used 24 gauge for these. I suggest four wire colors, 
 | Blue | SCL |
 
 [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_i2c_sl_side.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_i2c_sl_side.jpg) [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_i2c_m8_side.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_i2c_m8_side.jpg)
-
-
 </details>
 
+<details>
+<summary>One Wire</summary>
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_onewire.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_onewire.jpg)
+
+One wire requires 3 wires. I used 24 gauge for these. I suggest three wire colors, black, red, one other.
+
+| Wire Color     | Signal   | 
+| ------- | ------- |
+| Red | 3.3V Power | 
+| Black | Ground | 
+| Blue | Data | 
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_onewire_sl_side.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_onewire_sl_side.jpg) [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_onewire_m8_side.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_onewire_m8_side.jpg)
+</details>
