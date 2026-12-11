@@ -102,3 +102,10 @@ Power and data for a single [Neopixel LED](https://www.adafruit.com/product/1558
 The three pin connector here is unpolarized.
 </details>
 
+<details>
+<summary>Relay</summary>
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_relay.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_relay.jpg)
+
+Wire between the mainboard and the solid state relay board. I suggest at least three colors: red, black, and some third color. Red and black provide power to the low voltage side of the relay board, and the other four wires switch the solid state relays. The connector is the same on both sides, but note the different pinout on each side of the wire. In the picture above, the left side connects to the relay board and the right side to the mainboard.
+</details>
