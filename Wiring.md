@@ -59,3 +59,19 @@ One wire requires 3 wires. I used 24 gauge for these. I suggest three wire color
 
 [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_onewire_sl_side.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_onewire_sl_side.jpg) [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_onewire_m8_side.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_onewire_m8_side.jpg)
 </details>
+
+<details>
+<summary>LED</summary>
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_LED.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_LED.jpg)
+
+These wires will be powering the LEDs. In my case, that is ~1.5A per strip, or about 18W. I used 18 gauge wires for these. I suggest two wire colors, red/yellow and black. I didn't have black, so I used blue.
+
+| Wire Color     | Signal   | 
+| ------- | ------- |
+| Red | 12V Power | 
+| Black | Ground |
+
+* One side is a [DC barrel jack](https://www.digikey.com/en/products/detail/switchcraft-inc/712A/109407). The center should be 12V.
+* The other side is a [2x2 Molex Mini-fit Jr connector](https://www.digikey.com/en/products/detail/molex/0039013045/3160117). The two pins closer to the latch should be ground.
+
