@@ -109,3 +109,14 @@ The three pin connector here is unpolarized.
 
 Wire between the mainboard and the solid state relay board. I suggest at least three colors: red, black, and some third color. Red and black provide power to the low voltage side of the relay board, and the other four wires switch the solid state relays. The connector is the same on both sides, but note the different pinout on each side of the wire. In the picture above, the left side connects to the relay board and the right side to the mainboard.
 </details>
+
+<details>
+<summary>On/Off Switch</summary>
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_slide_switch.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_slide_switch.jpg)
+
+Connects a [DPDT switch](https://www.digikey.com/en/products/detail/nidec-components/MFS201N-Z/5086556) to the mainboard. With a battery present, this switch is the only way to completely power down the MCU. This switch does two things:
+ * Ties the EN pin of the feather to ground. This turns off the regulator on the feather and shuts down the MCU.
+ * Ties the EN pin of the main switching regulator on the mainboard to ground. This turns off the 12v->5v step down regulator.
+The combination of these two things removes all power from the mainboard except for on the battery pins. These enable signals are both low power, so 24-30 gauge wire is fine. I suggest two colors to differentiate between the ground and EN signals.
+</details>
