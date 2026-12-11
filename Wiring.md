@@ -74,4 +74,14 @@ These wires will be powering the LEDs. In my case, that is ~1.5A per strip, or a
 
 * One side is a [DC barrel jack](https://www.digikey.com/en/products/detail/switchcraft-inc/712A/109407). The center should be 12V.
 * The other side is a [2x2 Molex Mini-fit Jr connector](https://www.digikey.com/en/products/detail/molex/0039013045/3160117). The two pins closer to the latch should be ground.
+</details>
 
+<details>
+<summary>12V Power</summary>
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_12v.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/wiring_12v.jpg)
+
+This wire connects the AC to DC power supply to the mainboard. All the 12V power goes through this wire, so it should be reasonably thick. 
+
+For this wire, start with a [premade DC cable assembly](https://www.digikey.com/en/products/detail/tensility/10-01779/5638255). Cut to length, and wire to a [4-pin connector](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/1-1123722-4/686668) with [crimp contacts](https://www.digikey.com/en/products/detail/jst-sales-america-inc/SVH-21T-P1-1/26213076). Only two wires of the connector need to be populated. Note that the crimp housing and contacts I list here are from different manufacturers. These are the ones I used and they worked fine. You can also use the contacts and sockets from the same manufacturer.
+</details>
