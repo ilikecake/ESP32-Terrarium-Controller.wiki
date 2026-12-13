@@ -44,3 +44,20 @@ Next, install the power entry module and NEMA 5-15 sockets. Note: install the so
 Next you will need to install the wires to the NEMA 5-15 sockets on the bottom of the case. These wires need to be 14 gauge solid wire. Start with the four hot (black) wires. Bend them so that they go between the screw terminals on the relay board and the lower set of stab-in receptacles in the connectors. Push them in enough so that they stay put, but you don't need to cut the insulation at this point.
 
 [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/hv_wiring_switched_hot.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/hv_wiring_switched_hot.jpg)
+
+Next, you will want to cut and terminate a white and green wire as shown below. One end of each wire is terminated with a [.25" QC connector](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/42281-1/288367). Try to get the QC connector aligned as shown WRT the bends in the wire.
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/hv_wiring_neutral_wire.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/hv_wiring_neutral_wire.jpg)
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/hv_wiring_ground_wire.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/hv_wiring_ground_wire.jpg)
+
+Push these two wires into the other sets of stab in connectors as shown. The white (neutral) wire should be in the middle and the green (ground) wire is at the top. The wire does not need to be perfectly set in all the connectors at this step, just get them close.
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/hv_wiring_neutral_gnd_wire_install_1.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/hv_wiring_neutral_gnd_wire_install_1.jpg)
+
+One at a time, starting at the socket farthest from the power entry, push the back cap onto the sockets to set the wires into the IDC sockets. This is very difficult to do by hand, but I had good luck using a C-clamp to push the cap onto the socket.
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/hv_wiring_neutral_gnd_wire_install_2.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/hv_wiring_neutral_gnd_wire_install_2.jpg)
+
+In order, install the caps on the other three sockets. Plug in the neutral and ground wires to the power entry module as shown. At this point, also make sure the rest of the wires are fully installed and the screw clamps are tight.
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/hv_wiring_neutral_gnd_wire_install_3.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/hv_wiring_neutral_gnd_wire_install_3.jpg)
