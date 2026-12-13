@@ -61,3 +61,14 @@ One at a time, starting at the socket farthest from the power entry, push the ba
 In order, install the caps on the other three sockets. Plug in the neutral and ground wires to the power entry module as shown. At this point, also make sure the rest of the wires are fully installed and the screw clamps are tight.
 
 [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/hv_wiring_neutral_gnd_wire_install_3.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/hv_wiring_neutral_gnd_wire_install_3.jpg)
+
+Before continuing with assembly, test the high voltage section:
+ * Double check your wiring and make sure there are no loose wires.
+ * Install a fuse in the fuse holder.
+ * Install the DC wire to the output connector of the AC/DC converter.
+ * Verify the switch on the power entry module is off. *** Do not touch anything inside the HV section after this point ***
+ * Plug in a power cord to the power entry module. 
+ * Switch on the power entry module.
+ * Observe the green LED on the power supply. It should tube on when you turn on the power.
+ * Using a multimeter, measure the DC barrel connector on the output wire. It should give a voltage of ~12V.
+ * Switch off the power supply and do not touch the high voltage section for a bit to give the large capacitors time to discharge.
