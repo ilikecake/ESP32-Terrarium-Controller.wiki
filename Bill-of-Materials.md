@@ -17,3 +17,56 @@ My terrariums consist of these components
 * [Mount for UV Fixture](https://www.mcmaster.com/13985A27/)
 
 </details>
+
+Controller Components
+* Main CPU: [Adafruit ESP32-S3 feather](https://www.adafruit.com/product/5477)
+* Display: []()
+* AC/DC Power Supply: []()
+* 4-Channel Solid State Relay Board: []()
+* Battery: []()
+* Neopixel: []()
+* RTC Battery
+
+Case Components
+* NEMA 5-15 Sockets
+* Power Entry Module
+* Fuse Holder
+* M8-3 Sockets
+* M8-4 Sockets
+* TS Sockets
+* DC Sockets
+* Slide Switch
+* Fan
+* Fuse
+
+* Molex SL, 3-Pin, Latching
+* Molex SL, 4-Pin Latching
+* Molex SL, 6-Pin Unpolarized
+* Molex SL, 4-Pin Unpolarized
+* Molex SL, 3-Pin Unpolarized
+* Molex SL, 2-Pin Unploarized
+* Molex SL Crimp Contacts
+* Mini-Fit Jr, 2x2 Pin Plug
+* Mini-Fit Jr Crimp Contacts
+* .25" QC Terminal
+* .25" QC Terminal, 14 Gauge
+* .25" QC Terminal, stacking
+* .110" QC Terminal
+* Wire Ferrules, 18 Gauge
+* 3 pin power socket
+* 4 pin power socket
+* crimp contacts for power sockets
+* DC transfer wire
+* Ribbon Cable
+
+Hardware
+* #4-40 Heat Set Inserts
+* #2-56 Heat Set Inserts
+* #4-40 Screws
+* #2-56 Screws
+
+Other
+* Plugs for M8-3
+* Plugs for M8-4
+* Plugs for DC Barrel Jack
+* TS Wire
