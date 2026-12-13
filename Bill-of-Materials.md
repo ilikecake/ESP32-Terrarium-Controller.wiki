@@ -19,13 +19,15 @@ My terrariums consist of these components
 </details>
 
 Controller Components
-* Main CPU: [Adafruit ESP32-S3 feather](https://www.adafruit.com/product/5477)
-* Display: []()
-* AC/DC Power Supply: []()
-* 4-Channel Solid State Relay Board: []()
-* Battery: []()
-* Neopixel: []()
-* RTC Battery
+| Component  | Description | Quantity |
+| ------------- | ------------- | --- |
+| Main CPU  | [Adafruit ESP32-S3 feather](https://www.adafruit.com/product/5477)  | 1 |
+| Display  | [Adafruit 2.8 TFT with Capacitive Touch](https://www.adafruit.com/product/2090)  | 1 |
+| AC to DC Converter | [Bel Power, 12V 65W PSU](https://www.digikey.com/en/products/detail/bel-power-solutions/VOF-65C-S12/10673668) | 1 |
+| 4-Channel SSR Board | [SainSmart 4-Channel SSR](https://www.sainsmart.com/products/4-8-channel-5v-2a-solid-state-relay-high-level-trigger) | 1 |
+| CPU Backup Battery | [Cylindrical Battery, 2200mAh](https://www.adafruit.com/product/1781) | 1 |
+| NeoPixel | [Adafruit Breadboard Friendly NeoPixel](https://www.adafruit.com/product/1312) | 1 |
+| RTC Battery | [CR2032 Battery](https://www.digikey.com/en/products/detail/fdk-america-inc/CR2032/1202936) | 1 |
 
 Case Components
 * NEMA 5-15 Sockets
