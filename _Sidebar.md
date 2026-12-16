@@ -6,6 +6,7 @@
   * [PCB Preparation](pcb-assembly)
   * [Wiring](wiring)
   * [High Voltage Wiring](High-Voltage-Wiring)
+  * [Case Assembly](case-assembly)
 * [Software and Setup](software-setup)
 * [Usage](usage)
 * [Extras](extras)
