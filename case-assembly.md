@@ -1,0 +1,1 @@
+Starting with the mainboard, take the ribbon cable and attach it to the socket underneath the USB port on the feather.
