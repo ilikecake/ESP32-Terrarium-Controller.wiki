@@ -16,6 +16,20 @@ Gently pick up both the mainboard and the display. Set them both into the case i
 
 ### Step 3
 
+Attach the slide switch to the mainboard. Make sure the slide switch is in the position shown.
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_slide_switch_plugged.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_slide_switch_plugged.jpg)
+
+### Step 4
+
+Plug the battery into the JST socket on the mainboard. If the switch is installed correctly, the mainboard should not power up when the battery is installed. If the LEDs on the mainboard light, the slide switch is in the wrong position.
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_battery_placed.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_battery_placed.jpg)
+
+Place the battery in the holder.
+
+### Step 5
+
 Move the mainboard into position. Before attaching it down, run the neopixel wire under the board as shown. Attach the mainboard to the case with four #4-40, 3/16" Length PHMS.
 
 [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_mainboard_install.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_mainboard_install.jpg)
