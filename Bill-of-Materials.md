@@ -59,7 +59,7 @@ Case Components
 * 4 pin power socket
 * crimp contacts for power sockets
 * DC transfer wire
-* Ribbon Cable
+* [Ribbon Cable](https://www.digikey.com/en/products/detail/gct/05-18-D-0101-A-4-06-4-T/21266717)
 
 Hardware
 * #4-40 Heat Set Inserts
