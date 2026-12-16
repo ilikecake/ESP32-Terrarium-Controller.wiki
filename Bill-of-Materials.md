@@ -30,7 +30,7 @@ Controller Components
 | RTC Battery | [CR2032 Battery](https://www.digikey.com/en/products/detail/fdk-america-inc/CR2032/1202936) | 1 |
 
 Case Components
-* NEMA 5-15 Sockets
+* [NEMA 5-15 Sockets](https://www.digikey.com/en/products/detail/qualtek/739W-X2-40/3691967)
 * Power Entry Module
 * Fuse Holder
 * M8-3 Sockets
