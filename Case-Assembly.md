@@ -30,7 +30,7 @@ Place the battery in the holder.
 
 ### Step 5
 
-Move the mainboard into position. Before attaching it down, run the neopixel wire under the board as shown. Attach the mainboard to the case with four #4-40, 3/16" Length PHMS.
+Move the mainboard into position. Before attaching it down, run the neopixel wire under the board as shown. Attach the mainboard to the case with four #4-40, 3/16" Length PHMS (blue arrows). Attach the battery to the case with the two printed brackets and four #2-56, 3/16" length PHMS (orange arrows).
 
 [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_mainboard_install.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_mainboard_install.jpg)
 
