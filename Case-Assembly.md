@@ -34,3 +34,9 @@ Move the mainboard into position. Before attaching it down, run the neopixel wir
 
 [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_mainboard_install.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_mainboard_install.jpg)
 
+### Step 6
+
+Install the slide switch to the case using two M2-.4 x 6mm screws. Note the orientation of the switch. The switch in the picture is in the off position.
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_slide_switch_installed.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_slide_switch_installed.jpg)
+
