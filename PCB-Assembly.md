@@ -1,0 +1,1 @@
+Solder the male headers to the bottom of the Feather board.
