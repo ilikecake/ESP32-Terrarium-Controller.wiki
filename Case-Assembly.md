@@ -36,7 +36,12 @@ Move the mainboard into position. Before attaching it down, run the neopixel wir
 
 ### Step 6
 
-Install the slide switch to the case using two M2-.4 x 6mm screws. Note the orientation of the switch. The switch in the picture is in the off position.
+Install the slide switch to the case using two M2-.4 x 6mm FHMS. Note the orientation of the switch. The switch in the picture is in the off position.
 
 [<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_slide_switch_installed.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_slide_switch_installed.jpg)
 
+### Step 7
+
+Install the four TS wires to the case. Use a 7/16" wrench to tighten the nuts on the inside of the case to keep the TS connectors from moving. Plug the four wires into the GPIO header on the mainboard. Match the connector number to the markings on the mainboard. The wire color is not critical, but I used red for the positive wire and blue for the negative wire.
+
+[<img src="https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_ts_connectors.jpg" height="300">](https://github.com/ilikecake/ESP32-Terrarium-Controller/blob/main/Pictures/assy_ts_connectors.jpg)
