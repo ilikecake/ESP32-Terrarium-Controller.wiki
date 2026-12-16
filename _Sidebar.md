@@ -3,6 +3,7 @@
 * [3D Printed Parts](3D-printed-parts)
 * [Mainboard](mainboard)
 * [Assembly](assembly)
+  * [PCB Preperation](pcb-assembly)
   * [Wiring](wiring)
   * [High Voltage Wiring](High-Voltage-Wiring)
 * [Software and Setup](software-setup)
